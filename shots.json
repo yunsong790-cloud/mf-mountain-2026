@@ -1,0 +1,8 @@
+{
+  "name": "1-start.png",
+  "query": "?shot=start&seed=1",
+  "name2": "2-play.png",
+  "query2": "?shot=play&seed=1",
+  "name3": "3-end.png",
+  "query3": "?shot=end&seed=1"
+}
